@@ -51,6 +51,15 @@
 | E00049 - Crear un tag con caracteres especiales                         | Cypress     | A-priori                       |
 | E00050 - Crear un tag con caracteres especiales                         | Cypress     | Pseudo Aleatorio Mockaroo      |
 | E00051 - Crear un tag con caracteres especiales                         | Cypress     | Aleatorio Faker                |
+| E00052 - Crear Member                        | Kraken     | A-priori                |
+| E00053 - Invalid Email Validation                          | Kraken     | A-priori                |
+| E00054 - Validación de Email Inválido y Longitud de Nota                         | Kraken     |A-priori                |
+| E00055 - Edit Member                         | Kraken     | A-priori               |
+| E00056 - Delete Member                         | Kraken     | A-priori               |
+| E00057 - Crear Member                        | Kraken     |Faker                |
+| E00058 - Invalid Email Validation                          | Kraken     | Faker                |
+| E00059 - Validación de Email Inválido y Longitud de Nota                         | Kraken     |Faker                |
+| E00060 - Edit Member                         | Kraken     | Faker               |
 | E00061 - Crear Member - datos a-priori                  | Cypress     | Apriori                                   |
 | E00062 - Crear Member - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
 | E00063 - Crear Member - datos aleatorios con Faker      | Cypress     | Aleatorio Faker                           |
@@ -81,3 +90,26 @@
 | E00088 - Buscar Member by Name - datos a-priori         | Cypress     | Apriori                                   |
 | E00089 - Buscar Member by Name - datos seudo aleatorios Mockaroo | Cypress | Seudo Aleatorio Mockaroo                  |
 | E00090 - Buscar Member by Name - datos aleatorios con Faker | Cypress | Aleatorio Faker                           |
+| E00091: Crear nueva Page con datos a-priori generados con Mockaroo                   | Cypress     | A-priori                         |
+| E00092: Crear nueva Page con datos online generados pseudo aleatorios               | Cypress     | Pseudo Aleatorio Mockaroo        |
+| E00093: Crear nueva Page con datos online generados aleatorios                      | Cypress     | Aleatorio Faker                  |
+| E00094: Crear Page vacía. [BUG]                                                     | Cypress     | A-priori                         |
+| E00095: Crear Page con un título mayor a 255 caracteres generado online aleatorio   | Cypress     | Aleatorio Faker                  |
+| E00096: Crear Page con contenido HTML generado aleatorio online                     | Cypress     | Aleatorio Faker                  |
+| E00097: Crear Page con contenido HTML corrupto generado aleatorio online            | Cypress     | Aleatorio Faker                  |
+| E00098: Editar Page con datos a-priori generados con Mockaroo                        | Cypress     | A-priori                         |
+| E00099: Editar Page con datos generados aleatoriamente con FakeJS                   | Cypress     | Aleatorio Faker                  |
+| E000100: Editar Page con datos online generados pseudo aleatorios                   | Cypress     | Pseudo Aleatorio Mockaroo        |
+| E000101: Unpublish page creada con contenido aleatorio                   | Cypress     | Aleatorio Faker        |
+| E000102: Delete Page con data generada aleatoria         | Cypress     | Aleatorio Faker|
+| E000103: Editar subheader con datos a-priori generados con Mockaroo           | Cypress     | A-priori Mockaroo   |
+| E000104: Editar subheader con datos a-priori generados con Mockaroo y largo >200 | Cypress     | A-priori Mockaroo   |
+| E000105: Editar subheader con datos pseudo aleatorios generados online        | Cypress     | Pseudo-aleatorio    |
+| E000107: Editar subheader con datos aleatorios generados online               | Cypress     | Aleatorio Faker     |
+| E000108: Duplicar una Página con contenido aleatorio         | Cypress     | Aleatorio Faker        |
+| E000109: Agregar Tag a una Página con contenido aleatorio    | Cypress     | Aleatorio Faker        |
+| E000110: Agregar Feature a una Página con contenido aleatorio| Cypress     | Aleatorio Faker        |
+| E000111: Editar meta Title y meta Description con datos a-priori | Cypress     | A-priori Mockaroo       |
+| E000112: Editar subheader con datos pseudo aleatorios            | Cypress     | Pseudo-aleatorio Mockaroo |
+| E000113: Editar meta Title y meta Description con datos aleatorios| Cypress    | Aleatorio Faker         |
+| E000114: Editar meta Title con longitud superior a 70 caracteres | Cypress     | A-priori Mockaroo       |
