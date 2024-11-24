@@ -113,3 +113,11 @@
 | E000112: Editar subheader con datos pseudo aleatorios            | Cypress     | Pseudo-aleatorio Mockaroo |
 | E000113: Editar meta Title y meta Description con datos aleatorios| Cypress    | Aleatorio Faker         |
 | E000114: Editar meta Title con longitud superior a 70 caracteres | Cypress     | A-priori Mockaroo       |
+| E000115: Editar subheader con datos a-priori generados con Mockaroo | Cypress     | A-priori Mockaroo       |
+| E000116: Editar announcement con texto superior a 200 caracteres | Cypress     | Generación aleatoria Faker |
+| E000117: Editar announcement con datos pseudo aleatorios generados online | Cypress | Pseudo-aleatorio Mockaroo |
+| E000118: Editar announcement con datos aleatorios generados online | Cypress | Aleatorio Faker         |
+| E000119: Crear un page | Kraken | A-priori         |
+| E000120: Crear una page vacia. sin contenido. | Kraken |  A-priori           |
+| E000121: Eliminamos una Page previamente creada | Kraken | A-priori         |
+| E000122: Delete Member Aletorio | Kraken |  Faker        |
