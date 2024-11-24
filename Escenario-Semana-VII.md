@@ -21,6 +21,18 @@
 | E00019 - Crear un post vacío                       | Cypress     | A-priori                       |
 | E00020 - Crear un post vacío                       | Cypress     | Pseudo Aleatorio Mockaroo      |
 | E00021 - Crear un post vacío                       | Cypress     | Aleatorio Faker                |
+| E00022 - Editar título del sitio                                 | Cypress     | A-priori                       |
+| E00023 - Editar título del sitio                                 | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00024 - Editar título del sitio                                 | Cypress     | Aleatorio Faker                |
+| E00025 - Editar la descripción del sitio                        | Cypress     | A-priori                       |
+| E00026 - Editar la descripción del sitio                        | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00027 - Editar la descripción del sitio                        | Cypress     | Aleatorio Faker                |
+| E00028 - Editar el lenguaje del sitio con números               | Cypress     | A-priori                       |
+| E00029 - Editar el lenguaje del sitio con números               | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00030 - Editar el lenguaje del sitio con números               | Cypress     | Aleatorio Faker                |
+| E00031 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | A-priori                       |
+| E00032 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00033 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | Aleatorio Faker                |
 | E00061 - Crear Member - datos a-priori                  | Cypress     | Apriori                                   |
 | E00062 - Crear Member - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
 | E00063 - Crear Member - datos aleatorios con Faker      | Cypress     | Aleatorio Faker                           |
