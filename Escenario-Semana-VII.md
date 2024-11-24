@@ -1,0 +1,32 @@
+| Nombre del Escenario                                     | Herramienta | Tipo de Prueba                             |
+|----------------------------------------------------------|-------------|-------------------------------------------|
+| E00061 - Crear Member - datos a-priori                  | Cypress     | Apriori                                   |
+| E00062 - Crear Member - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
+| E00063 - Crear Member - datos aleatorios con Faker      | Cypress     | Aleatorio Faker                           |
+| E00064 - Invalid Email Validation - datos a-priori      | Cypress     | Apriori                                   |
+| E00065 - Invalid Email Validation - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
+| E00066 - Invalid Email Validation - Aleatorio Faker     | Cypress     | Aleatorio Faker                           |
+| E00067 - Validación de Email Inválido y Longitud de Nota - datos a-priori | Cypress | Apriori                                   |
+| E00068 - Validación de Email Inválido y Longitud de Nota - datos seudo aleatorios Mockaroo | Cypress | Seudo Aleatorio Mockaroo                  |
+| E00069 - Validación de Email Inválido y Longitud de Nota - Aleatorio Faker | Cypress | Aleatorio Faker                           |
+| E00070 - Edit Member - datos a-priori                   | Cypress     | Apriori                                   |
+| E00071 - Edit Member - datos seudo aleatorios Mockaroo  | Cypress     | Seudo Aleatorio Mockaroo                  |
+| E00072 - Edit Member - Aleatorio Faker                  | Cypress     | Aleatorio Faker                           |
+| E00073 - Delete Member - datos a-priori                 | Cypress     | Apriori                                   |
+| E00074 - Delete Member - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
+| E00075 - Delete Member - Aleatorio Faker                | Cypress     | Aleatorio Faker                           |
+| E00076 - Invalid Email Validation Retry - datos a-priori | Cypress    | Apriori                                   |
+| E00077 - Invalid Email Validation Retry - datos seudo aleatorios Mockaroo | Cypress | Seudo Aleatorio Mockaroo                  |
+| E00078 - Invalid Email Validation Retry - datos aleatorios con Faker | Cypress | Aleatorio Faker                           |
+| E00079 - Invalid Email Validation Retry Color Red Input - datos a-priori | Cypress | Apriori                                   |
+| E00080 - Invalid Email Validation Retry Color Red Input - datos seudo aleatorios Mockaroo | Cypress | Seudo Aleatorio Mockaroo                  |
+| E00081 - Invalid Email Validation Retry Color Red Input - datos aleatorios con Faker | Cypress | Aleatorio Faker                           |
+| E00082 - Delete Member - datos a-priori                 | Cypress     | Apriori                                   |
+| E00083 - Delete Member - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
+| E00084 - Delete Member - datos aleatorios con Faker     | Cypress     | Aleatorio Faker                           |
+| E00085 - Buscar Member by email - datos a-priori        | Cypress     | Apriori                                   |
+| E00086 - Buscar Member by email - datos seudo aleatorios Mockaroo | Cypress | Seudo Aleatorio Mockaroo                  |
+| E00087 - Buscar Member by email - datos aleatorios con Faker | Cypress | Aleatorio Faker                           |
+| E00088 - Buscar Member by Name - datos a-priori         | Cypress     | Apriori                                   |
+| E00089 - Buscar Member by Name - datos seudo aleatorios Mockaroo | Cypress | Seudo Aleatorio Mockaroo                  |
+| E00090 - Buscar Member by Name - datos aleatorios con Faker | Cypress | Aleatorio Faker                           |
