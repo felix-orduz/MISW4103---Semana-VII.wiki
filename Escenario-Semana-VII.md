@@ -1,3 +1,9 @@
+| Estrategia | Descripción estrategias |
+|------------|-------------------------|
+| Pool de datos a priori | Se generaron archivos .json, cada uno de los cuales contiene los datos específicos para las pruebas que utilizan esta estrategia. Estos archivos están ubicados en la ruta ./cypress/fixtures. |
+| Pool de datos (pseudo) aleatorio dinámico | Para esta estrategia, se utiliza una API proporcionada por la herramienta Mockaroo. Durante la ejecución de cada prueba, en la sección beforeEach o en la misma prueba, se realiza un llamado GET a la API, que devuelve un archivo JSON con los datos requeridos. |
+| Escenario aleatorio | Se recurre al framework Faker para la generación de datos aleatorios. En las pruebas que implementan esta estrategia, los datos se generan dinámicamente cada vez que son necesarios, garantizando la aleatoriedad. |
+
 | Nombre del Escenario                                     | Herramienta | Tipo de Prueba                             |
 |----------------------------------------------------------|-------------|-------------------------------------------|
 | E0001 - Crear un post con título                   | Cypress     | A-priori                       |
