@@ -1,5 +1,26 @@
 | Nombre del Escenario                                     | Herramienta | Tipo de Prueba                             |
 |----------------------------------------------------------|-------------|-------------------------------------------|
+| E0001 - Crear un post con título                   | Cypress     | A-priori                       |
+| E0002 - Crear un post con título                   | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E0003 - Crear un post con título                   | Cypress     | Aleatorio Faker                |
+| E0004 - Crear un post con contenido                | Cypress     | A-priori                       |
+| E0005 - Crear un post con contenido                | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E0006 - Crear un post con contenido                | Cypress     | Aleatorio Faker                |
+| E0007 - Editar el título de un post previamente creado | Cypress     | A-priori                       |
+| E0008 - Editar el título de un post previamente creado | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E0009 - Editar el título de un post previamente creado | Cypress     | Aleatorio Faker                |
+| E00010 - Editar el contenido de un post previamente creado | Cypress     | A-priori                       |
+| E00011 - Editar el contenido de un post previamente creado | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00012 - Editar el contenido de un post previamente creado | Cypress     | Aleatorio Faker                |
+| E00013 - Eliminar un post previamente creado       | Cypress     | A-priori                       |
+| E00014 - Eliminar un post previamente creado       | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00015 - Eliminar un post previamente creado       | Cypress     | Aleatorio Faker                |
+| E00016 - Editar el título con caracteres especiales | Cypress     | A-priori                       |
+| E00017 - Editar el título con caracteres especiales | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00018 - Editar el título con caracteres especiales | Cypress     | Aleatorio Faker                |
+| E00019 - Crear un post vacío                       | Cypress     | A-priori                       |
+| E00020 - Crear un post vacío                       | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00021 - Crear un post vacío                       | Cypress     | Aleatorio Faker                |
 | E00061 - Crear Member - datos a-priori                  | Cypress     | Apriori                                   |
 | E00062 - Crear Member - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
 | E00063 - Crear Member - datos aleatorios con Faker      | Cypress     | Aleatorio Faker                           |
