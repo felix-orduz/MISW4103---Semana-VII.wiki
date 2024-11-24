@@ -33,8 +33,6 @@
 | E00031 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | A-priori                       |
 | E00032 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | Pseudo Aleatorio Mockaroo      |
 | E00033 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | Aleatorio Faker                |
-| Nombre del Escenario                                                     | Herramienta | Tipo de Prueba                  |
-|--------------------------------------------------------------------------|-------------|---------------------------------|
 | E00034 - Crear un tag con nombre y descripción                          | Cypress     | A-priori                       |
 | E00035 - Crear un tag con nombre y descripción                          | Cypress     | Pseudo Aleatorio Mockaroo      |
 | E00036 - Crear un tag con nombre y descripción                          | Cypress     | Aleatorio Faker                |
