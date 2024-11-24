@@ -33,6 +33,26 @@
 | E00031 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | A-priori                       |
 | E00032 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | Pseudo Aleatorio Mockaroo      |
 | E00033 - Editar red social del sitio X(Twitter) caracteres inválidos | Cypress     | Aleatorio Faker                |
+| Nombre del Escenario                                                     | Herramienta | Tipo de Prueba                  |
+|--------------------------------------------------------------------------|-------------|---------------------------------|
+| E00034 - Crear un tag con nombre y descripción                          | Cypress     | A-priori                       |
+| E00035 - Crear un tag con nombre y descripción                          | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00036 - Crear un tag con nombre y descripción                          | Cypress     | Aleatorio Faker                |
+| E00037 - Editar un tag con su descripción                               | Cypress     | A-priori                       |
+| E00038 - Editar un tag con su descripción                               | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00039 - Editar un tag con su descripción                               | Cypress     | Aleatorio Faker                |
+| E00040 - Editar un tag con título y descripción                         | Cypress     | A-priori                       |
+| E00041 - Editar un tag con título y descripción                         | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00042 - Editar un tag con título y descripción                         | Cypress     | Aleatorio Faker                |
+| E00043 - Crear un tag duplicado con nombre y descripción                | Cypress     | A-priori                       |
+| E00044 - Crear un tag duplicado con nombre y descripción                | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00045 - Crear un tag duplicado con nombre y descripción                | Cypress     | Aleatorio Faker                |
+| E00046 - Eliminar un tag con título y descripción                       | Cypress     | A-priori                       |
+| E00047 - Eliminar un tag con título y descripción                       | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00048 - Eliminar un tag con título y descripción                       | Cypress     | Aleatorio Faker                |
+| E00049 - Crear un tag con caracteres especiales                         | Cypress     | A-priori                       |
+| E00050 - Crear un tag con caracteres especiales                         | Cypress     | Pseudo Aleatorio Mockaroo      |
+| E00051 - Crear un tag con caracteres especiales                         | Cypress     | Aleatorio Faker                |
 | E00061 - Crear Member - datos a-priori                  | Cypress     | Apriori                                   |
 | E00062 - Crear Member - datos seudo aleatorios Mockaroo | Cypress     | Seudo Aleatorio Mockaroo                  |
 | E00063 - Crear Member - datos aleatorios con Faker      | Cypress     | Aleatorio Faker                           |
